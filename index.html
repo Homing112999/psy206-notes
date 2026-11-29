@@ -1,0 +1,547 @@
+<!doctype html><html lang="zh-Hant-HK"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PSY206 溫習筆記</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1d1d1f;--muted:#6b6b70;--card:#fff;--line:#e3e3e0;--accent:#2f5496;--accent-soft:#e8eef8;--good:#1e7a45;--tagsaq:#b3261e;--taglaq:#7a4bb3}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#16171a;--fg:#ececec;--muted:#a0a0a8;--card:#1f2024;--line:#33343a;--accent:#8fb0ff;--accent-soft:#232c40;--good:#5fd08f;--tagsaq:#ff8a80;--taglaq:#c9a7ff}}
+:root[data-theme="dark"]{--bg:#16171a;--fg:#ececec;--muted:#a0a0a8;--card:#1f2024;--line:#33343a;--accent:#8fb0ff;--accent-soft:#232c40;--good:#5fd08f;--tagsaq:#ff8a80;--taglaq:#c9a7ff}
+*{box-sizing:border-box} h2,h3{scroll-margin-top:110px}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang TC","Microsoft JhengHei","Noto Sans TC",sans-serif}
+header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header.top .in{max-width:1000px;margin:0 auto;padding:10px 16px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
+header.top b{color:var(--accent)}
+header.top nav{display:flex;gap:6px;flex-wrap:wrap}
+header.top nav a{text-decoration:none;color:var(--fg);padding:4px 10px;border-radius:999px;background:var(--accent-soft);font-size:14px}
+main{max-width:1000px;margin:0 auto;padding:16px}
+h1{font-size:28px;margin:24px 0 4px} h2{font-size:22px;margin:40px 0 10px;padding-top:8px;border-top:2px solid var(--accent)}
+h3{font-size:18px;margin:26px 0 8px;color:var(--accent)} h4{font-size:16px;margin:18px 0 6px}
+.muted{color:var(--muted);font-size:14px}
+.bi{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card);margin:8px 0 14px}
+.bi .row{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.bi .row:first-child{border-top:0}
+.bi .en,.bi .zh{padding:10px 12px} .bi .zh{border-left:1px solid var(--line)}
+@media (max-width:700px){.bi .row{grid-template-columns:1fr} .bi .zh{border-left:0;border-top:1px dashed var(--line);background:var(--accent-soft)}}
+.tag{display:inline-block;font-size:12px;padding:1px 8px;border-radius:999px;border:1px solid currentColor;margin-right:4px;color:var(--accent)}
+.tag-SAQ{color:var(--tagsaq)} .tag-LAQ{color:var(--taglaq)}
+table.info{border-collapse:collapse;width:100%;background:var(--card)}
+table.info td,table.info th{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+table.info th{background:var(--accent-soft)}
+.mcq{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:10px 0}
+.mcq .q{font-weight:600} .mcq .qzh{font-weight:600;margin-bottom:6px}
+.mcq label{display:block;padding:6px 8px;border-radius:8px;cursor:pointer}
+.mcq label:hover{background:var(--accent-soft)}
+.mcq input{margin-right:8px}
+.mcq label.right{background:color-mix(in srgb,var(--good) 18%,transparent)}
+.mcq label.wrong{background:color-mix(in srgb,var(--tagsaq) 18%,transparent)}
+.mcq .fb{display:none;margin-top:6px;font-size:14px} .mcq.done .fb{display:block}
+.btn{font:inherit;padding:8px 16px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--bg);cursor:pointer}
+.score{font-weight:700;margin-left:10px}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin:10px 0}
+summary{cursor:pointer;font-weight:600;color:var(--accent)}
+.qbox{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:12px 14px;margin:10px 0}
+.dl a{display:inline-block;margin:4px 8px 4px 0;color:var(--accent)}
+footer{max-width:1000px;margin:30px auto;padding:16px;color:var(--muted);font-size:13px}
+</style></head><body>
+<header class="top"><div class="in"><b>PSY206 溫習</b><nav>
+<a href="#overview">考試概覽</a><a href="#notes">溫習筆記</a><a href="#mock">模擬試卷</a><a href="#answers">答案</a></nav></div></header>
+<main>
+<h1>PSY206 Research Methods and Designs</h1>
+<p><b>Revision Notes &amp; Mock Exam｜溫習筆記及模擬考試（中英對照）</b></p>
+<p class="dl">下載 Download：<a href="PSY206_溫習筆記及模擬考試.docx">Word (.docx)</a><a href="PSY206_溫習筆記及模擬考試.pdf">PDF</a></p>
+<p class="muted">Based only on the course files &#x27;Revision of Key Content&#x27; and &#x27;AT6 Examination Guidelines&#x27;. The mock exam and marking scheme are practice materials written to follow the guidelines&#x27; format; they are not official papers or official marking schemes. *Sampling-method names are added to match the descriptions in the slides (names were images in the source).<br>內容只根據課程文件《Revision of Key Content》及《AT6 Examination Guidelines》整理。模擬試卷及評分參考按 guidelines 格式擬定，供練習用，並非官方試卷或官方評分準則。*抽樣方法名稱是按投影片描述補上（原文件中名稱為圖片）。</p>
+<h2 id="overview">Part A　Exam Overview｜考試概覽</h2>
+<table class="info"><tr><th>Item 項目</th><th>Details 詳情</th></tr>
+<tr><td>Weighting<br><span class='muted'>比重</span></td><td>佔總分 40%</td></tr>
+<tr><td>Duration<br><span class='muted'>時間</span></td><td>2 小時</td></tr>
+<tr><td>Format<br><span class='muted'>形式</span></td><td>Closed book 閉卷</td></tr>
+<tr><td>Section A: Multiple-choice<br><span class='muted'>甲部：多項選擇題</span></td><td>30 題，每題 1.5%，共 45%｜所有課題、所有重點</td></tr>
+<tr><td>Section B: Short-answer<br><span class='muted'>乙部：短答題</span></td><td>3 題，每題 10%，共 30%｜課題 2、6、7、8</td></tr>
+<tr><td>Section C: Long-answer<br><span class='muted'>丙部：長答題</span></td><td>1 題，25%（第 5 頁寫 25%，第 11 頁寫 20%；45+30+25=100，所以應為 25%，建議向老師確認）｜研究設計應用</td></tr>
+</table>
+<h3>Short-answer topics (30%)｜短答題範圍</h3><div class="bi">
+<div class="row"><div class="en">2 Ethics: Participants and Their Rights: Risk and Benefit of Research; Key Ethical Principles in Research</div><div class="zh">2 倫理：參加者及其權利：研究的風險與效益；研究的主要倫理原則</div></div>
+<div class="row"><div class="en">6 Research Design: Observation: Observational Methods; Issues in Observational Research</div><div class="zh">6 研究設計：觀察法：觀察方法；觀察研究的問題</div></div>
+<div class="row"><div class="en">7 Research Design: Questionnaire: Sampling Methods in Survey Research; Survey Methods; Survey-Research Designs</div><div class="zh">7 研究設計：問卷：調查研究的抽樣方法；調查方法；調查研究設計</div></div>
+<div class="row"><div class="en">8 Research Design: Experiment: Independent Groups Designs; Complex Designs</div><div class="zh">8 研究設計：實驗：獨立組別設計；複合設計</div></div>
+</div>
+<h3>Short-answer question types｜短答題題型</h3><div class="bi">
+<div class="row"><div class="en">Definition-based / Descriptive: define or describe something</div><div class="zh">定義／描述題：解釋或描述一個概念</div></div>
+<div class="row"><div class="en">Analyze-based: analyse a given scenario, identify key issues, propose suggestions/solutions</div><div class="zh">分析題：分析情境、找出關鍵問題、提出建議／解決方法</div></div>
+<div class="row"><div class="en">Example-based: illustrate a concept with an example</div><div class="zh">舉例題：用例子說明概念</div></div>
+<div class="row"><div class="en">Comparison: identify similarities and differences between concepts</div><div class="zh">比較題：指出概念之間的異同</div></div>
+</div>
+<h3>Long-answer focus (25%)｜長答題重點</h3><div class="bi">
+<div class="row"><div class="en">Survey design: cross-sectional design, longitudinal design</div><div class="zh">調查設計：橫斷面設計、縱向設計</div></div>
+<div class="row"><div class="en">Experiment: independent groups design, repeated measures design</div><div class="zh">實驗：獨立組別設計、重複測量設計</div></div>
+<div class="row"><div class="en">For each design know how to: formulate research questions &amp; hypotheses; measure / manipulate / control variables; recruit / assign participants; collect data; analyse data</div><div class="zh">每種設計都要識得：訂立研究問題同假設；量度／操弄／控制變量；招募／分配參加者；收集數據；分析數據</div></div>
+</div>
+<h3>Exam tips｜應試貼士</h3><div class="bi">
+<div class="row"><div class="en">Study and review all key content.</div><div class="zh">溫習所有重點內容。</div></div>
+<div class="row"><div class="en">Bring a pen and correction pen (short &amp; long answers), HB pencil and eraser (MC).</div><div class="zh">帶原子筆同改錯帶（短答、長答用），HB 鉛筆同擦膠（選擇題用）。</div></div>
+<div class="row"><div class="en">MC questions are answered on a separate MC answer sheet with an HB pencil.</div><div class="zh">選擇題要用 HB 鉛筆填喺另一張答題紙。</div></div>
+<div class="row"><div class="en">Short/long answers: read the questions and requirements carefully; write as detailed as possible.</div><div class="zh">短答／長答：小心讀清楚題目要求；答得越詳細越好。</div></div>
+</div>
+<h2 id="notes">Part B　Revision Notes｜溫習筆記</h2><p class="muted">★SAQ／★LAQ＝guidelines 指明會考短答／長答的部分；所有課題都會出選擇題。</p>
+<h3 id="t1">Topic 1  Introduction<br>課題 1　導論</h3><p><span class="tag tag-MC">MC｜選擇題</span></p>
+<h4>Unscientific Inquiry｜不科學的探究</h4><div class="bi">
+<div class="row"><div class="en">Inaccurate observation; Overgeneralization; Selective observation; Ex post facto hypothesizing; Ego involvement in understanding; Pseudoscience</div><div class="zh">觀察不準確；過度概括；選擇性觀察；事後假設；理解時涉及自我（個人立場）；偽科學</div></div>
+</div>
+<h4>Core principles of the Scientific Method｜科學方法的核心原則</h4><div class="bi">
+<div class="row"><div class="en">Research is the use of the scientific method in the search of knowledge. Everything is open to question!</div><div class="zh">研究就是用科學方法去尋找知識。所有嘢都可以被質疑！</div></div>
+<div class="row"><div class="en">Tentative: scientific knowledge is not absolute and always open to revision; new evidence can change or refine theories (e.g., Newton&#x27;s laws expanded by Einstein&#x27;s relativity).</div><div class="zh">暫定性：科學知識唔係絕對，隨時可以修正；新證據可以改變或完善理論（例：牛頓定律被愛因斯坦相對論擴展）。</div></div>
+<div class="row"><div class="en">Observation: science begins with careful observation; observations can be qualitative (descriptive) or quantitative (measurable); they help identify patterns, ask questions and form hypotheses.</div><div class="zh">觀察：科學由仔細觀察開始；觀察可以係質性（描述）或量化（可量度）；幫助找出規律、提出問題、建立假設。</div></div>
+<div class="row"><div class="en">Objectivity: be unbiased; base conclusions on evidence, not personal beliefs; use controlled experiments, standardized methods and peer review.</div><div class="zh">客觀性：唔帶偏見；結論基於證據而非個人信念；用控制實驗、標準化方法同同儕評審。</div></div>
+<div class="row"><div class="en">Replication: research must be repeatable by other scientists; helps detect errors, fraud or chance; results that cannot be replicated are not reliable.</div><div class="zh">可重複性：研究要可以被其他科學家重做；幫助發現錯誤、造假或偶然；無法重複的結果唔可靠。</div></div>
+<div class="row"><div class="en">Transparency: be open about methods, data and reasoning so others can evaluate, challenge or build on the work.</div><div class="zh">透明度：公開方法、數據同推理，等其他人可以評估、挑戰或延伸研究。</div></div>
+<div class="row"><div class="en">To judge real and true: logical support (theory) + empirical support (observation).</div><div class="zh">判斷真偽：邏輯支持（理論）＋實證支持（觀察）。</div></div>
+</div>
+<h4>Theory &amp; Hypothesis｜理論與假設</h4><div class="bi">
+<div class="row"><div class="en">Theory: explains a particular phenomenon (e.g., learning theory).</div><div class="zh">理論：解釋某個現象（例：學習理論）。</div></div>
+<div class="row"><div class="en">Hypothesis: predicts something that ought to be observed in the real world if a theory is correct (e.g., the more children are praised, the higher self-esteem they will have).</div><div class="zh">假設：如果理論正確，預測現實世界應該觀察到的結果（例：小朋友被讚得越多，自尊感越高）。</div></div>
+</div>
+<h4>Goals of the Scientific Method (depression &amp; helplessness example)｜科學方法的目標（以抑鬱與無助感為例）</h4><div class="bi">
+<div class="row"><div class="en">Description: define, classify, catalogue or categorize events and relationships (e.g., describe helplessness symptoms in depression).</div><div class="zh">描述：定義、分類、編目事件及關係（例：描述抑鬱症的無助症狀）。</div></div>
+<div class="row"><div class="en">Prediction: predict behaviour when correlations among variables are identified (e.g., as depression increases, more helplessness symptoms).</div><div class="zh">預測：找到變量之間的相關後預測行為（例：抑鬱程度越高，無助症狀越多）。</div></div>
+<div class="row"><div class="en">Explanation: identify the cause(s) of a phenomenon (e.g., unsolvable problems make participants more pessimistic than solvable problems).</div><div class="zh">解釋：找出現象的原因（例：做無解難題的參加者比做可解題的更悲觀）。</div></div>
+<div class="row"><div class="en">Application: apply knowledge to change people&#x27;s lives for the better (e.g., masterable tasks reduce depressives&#x27; helplessness).</div><div class="zh">應用：運用知識改善人們生活（例：容易完成的任務減少抑鬱患者的無助感）。</div></div>
+</div>
+<h3 id="t2">Topic 2  Ethics: Participants and Their Rights<br>課題 2　倫理：參加者及其權利</h3><p><span class="tag tag-MC">MC｜選擇題</span> <span class="tag tag-SAQ">Short answer｜短答</span></p>
+<h4>Ethical Issues to Consider Before Research｜研究前要考慮的倫理問題</h4><div class="bi">
+<div class="row"><div class="en">Before any study, the proposal must be reviewed to see if it meets ethical standards.</div><div class="zh">任何研究開始前，計劃書都要經審查，確認符合倫理標準。</div></div>
+<div class="row"><div class="en">Institutional Review Boards (IRBs): a panel reviewing all research involving human subjects; aim is to protect subjects&#x27; rights and interests (e.g., HKSYU Human Research Ethics Committee).</div><div class="zh">機構審查委員會（IRB）：審查所有涉及人類參加者的研究，保障參加者權利同利益（例：樹仁大學人類研究倫理委員會）。</div></div>
+<div class="row"><div class="en">Institutional Animal Care and Use Committees (IACUCs): review research with animals to ensure humane treatment (e.g., HKSTP IACUC).</div><div class="zh">動物護理及使用委員會（IACUC）：審查動物研究，確保動物得到人道對待（例：香港科技園 IACUC）。</div></div>
+</div>
+<h4>Risk and Benefit of Research  ★SAQ｜研究的風險與效益　★短答重點</h4><div class="bi">
+<div class="row"><div class="en">Risk: potential physical injury, social injury, and mental or emotional stress. Evaluate risks in terms of participants&#x27; everyday activities, physical &amp; mental health, and capabilities.</div><div class="zh">風險：可能造成身體傷害、社會傷害、精神或情緒壓力。評估風險要考慮參加者的日常活動、身心健康同能力。</div></div>
+<div class="row"><div class="en">Minimal risk: procedures are similar to what participants experience in everyday life.</div><div class="zh">最低風險：研究程序同參加者日常生活經歷相若。</div></div>
+<div class="row"><div class="en">Dealing with risk: whether &#x27;at risk&#x27; or &#x27;at minimal risk&#x27;, participants must be protected; more safeguards as risks become greater.</div><div class="zh">處理風險：無論屬「有風險」或「最低風險」，都要保護參加者；風險越大，保障措施要越多。</div></div>
+<div class="row"><div class="en">To protect from social risks: information should be anonymous; if not possible, maintain confidentiality.</div><div class="zh">防止社會風險：資料應匿名；做唔到就要保密。</div></div>
+<div class="row"><div class="en">Risk/benefit ratio: &#x27;Are the benefits greater than the risks?&#x27; &#x27;Is it worth it to do this research?&#x27;</div><div class="zh">風險／效益比：「效益是否大於風險？」「這個研究值得做嗎？」</div></div>
+<div class="row"><div class="en">Weigh costs, risks and benefits to: the participant; society/community; scientific knowledge.</div><div class="zh">衡量對以下三方的成本、風險及效益：參加者；社會／社區；科學知識。</div></div>
+<div class="row"><div class="en">Class scenario: students drink 2 oz of alcohol before a computer game to test cognitive effects. Think about physical (intoxication), social (peers/teachers knowing), and emotional risks; underage participants; need for safeguards.</div><div class="zh">課堂情境：學生飲 2 安士酒精後玩電腦遊戲，測試對認知的影響。要考慮身體風險（醉酒）、社會風險（同學／老師知道）、情緒風險；有冇未成年參加者；需要甚麼保障措施。</div></div>
+</div>
+<h4>Key Ethical Principles in Research  ★SAQ｜研究的主要倫理原則　★短答重點</h4><div class="bi">
+<div class="row"><div class="en">1. Voluntary participation: absolutely voluntary; right to discontinue at any time; no penalty for refusal or withdrawal. → May affect generalizability; tension with the need to conceal the nature of the study. (e.g., Rosenhan&#x27;s pseudo-patient study)</div><div class="zh">1. 自願參與：完全自願；隨時可以退出；拒絕或退出都唔會受懲罰。→ 可能影響結果的概括性；同需要隱瞞研究性質有矛盾。（例：Rosenhan 假病人實驗）</div></div>
+<div class="row"><div class="en">2. Informed consent: make clear the nature of the research and possible risks. Usually includes: purpose, who is doing the research, risks, benefits, compensation, participation is voluntary, no penalty for quitting early.</div><div class="zh">2. 知情同意：講清楚研究性質同可能風險。通常包括：研究目的、研究者、風險、效益、補償、自願參與、提早退出唔會受罰。</div></div>
+<div class="row"><div class="en">When participants cannot give legal consent (e.g., young children, mentally impaired): seek their &#x27;assent&#x27; whenever possible and obtain informed consent from parents or legal guardians.</div><div class="zh">參加者無法作法律上同意時（例：幼童、智力障礙人士）：盡量取得佢哋本人的「贊同」，並由家長或法定監護人簽知情同意。</div></div>
+<div class="row"><div class="en">3. No harm to the participants: harm includes embarrassment and psychological discomfort. Risk may be justified if potential benefits are high and participants are aware of the risk. (Can 100% of risk be eliminated?) e.g., Stanford prison experiment; Little Albert.</div><div class="zh">3. 不傷害參加者：傷害包括尷尬、心理不適。若潛在效益高而參加者知悉風險，風險或可接受。（能否百分百消除風險？）例：史丹福監獄實驗；小艾伯特實驗。</div></div>
+<div class="row"><div class="en">4. Anonymity: neither researchers nor readers can link a response to a respondent. Confidentiality: the researcher can identify a person&#x27;s responses but promises not to do so publicly.</div><div class="zh">4. 匿名：研究者同讀者都無法把答案對應到某人。保密：研究者認得出邊個答咗乜，但承諾唔會公開。</div></div>
+<div class="row"><div class="en">5. Deceiving participants: why? to study natural behaviour; to study processes not easily studied otherwise. Must justify necessity, no/minimal risk, no adverse effect on rights, no other method available. Debriefing: explain after participation and why deception was necessary.</div><div class="zh">5. 欺騙參加者：原因係研究自然行為；研究不用欺騙就難以研究的過程。須證明有必要、無或最低風險、不損參加者權利、無其他方法。事後解說：參與後向參加者解釋真相及欺騙的必要性。</div></div>
+<div class="row"><div class="en">6. Analysis and reporting: report all results (positive and negative); admit all limitations; avoid plagiarism (presenting another&#x27;s work as your own, copy-and-paste) → cite sources appropriately.</div><div class="zh">6. 分析與報告：所有結果（正面同負面）都要報告；承認所有局限；避免抄襲（將他人作品當自己的、複製貼上）→ 要適當引用來源。</div></div>
+</div>
+<h4>Case studies: which ethical issues?｜案例：涉及哪些倫理問題？</h4><div class="bi">
+<div class="row"><div class="en">Milgram experiment: &#x27;teachers&#x27; gave increasing shocks to a &#x27;pupil&#x27; for wrong answers → harm (stress), deception, right to withdraw.</div><div class="zh">Milgram 服從實驗：「老師」答錯就電擊「學生」並逐步加強 → 傷害（壓力）、欺騙、退出權。</div></div>
+<div class="row"><div class="en">Humphreys&#x27; &#x27;Tearoom Trade&#x27;: observed as &#x27;watch queen&#x27;, traced licence plates, interviewed men at home under the guise of a health survey → no informed consent, deception, privacy/confidentiality.</div><div class="zh">Humphreys「茶室交易」：扮「把風者」觀察，追查車牌，再假借健康調查上門訪問 → 無知情同意、欺騙、私隱／保密問題。</div></div>
+</div>
+<h3 id="t3">Topic 3  Formulation of Research Questions and Hypotheses<br>課題 3　訂立研究問題及假設</h3><p><span class="tag tag-MC">MC｜選擇題</span> <span class="tag tag-LAQ">Long answer｜長答</span></p>
+<h4>Research process｜研究流程</h4><div class="bi">
+<div class="row"><div class="en">Topic → Purpose → Research question → Literature review → Hypothesis → Conceptualization &amp; Operationalization</div><div class="zh">選題 → 研究目的 → 研究問題 → 文獻回顧 → 假設 → 概念化及操作化</div></div>
+</div>
+<h4>Purposes of Research｜研究目的</h4><div class="bi">
+<div class="row"><div class="en">Exploration: beginning familiarity with a new or unstudied topic (e.g., how do depressive people perceive new mental health services?).</div><div class="zh">探索：初步認識新或少人研究的題目（例：抑鬱人士點樣看新精神健康服務？）。</div></div>
+<div class="row"><div class="en">Description: what reality looks like; quantitative (percentages, age, income) or qualitative (details, subjective experience).</div><div class="zh">描述：現實是怎樣；量化（百分比、年齡、收入）或質性（細節、主觀經驗）。</div></div>
+<div class="row"><div class="en">Prediction: future events and consequences (e.g., as depression increases, will helplessness increase?).</div><div class="zh">預測：未來事件及後果（例：抑鬱加深，無助感會否增加？）。</div></div>
+<div class="row"><div class="en">Explanation: reasons / cause-effect (e.g., will unsolvable problems make people more pessimistic?).</div><div class="zh">解釋：原因／因果（例：無解難題會否令人更悲觀？）。</div></div>
+<div class="row"><div class="en">Application: use knowledge to improve lives (e.g., will easily-achieved tasks decrease helplessness?).</div><div class="zh">應用：運用知識改善生活（例：容易完成的任務會否減少無助感？）。</div></div>
+<div class="row"><div class="en">Evaluation: evaluate programmes, interventions, treatments (e.g., effectiveness of a treatment).</div><div class="zh">評估：評估計劃、介入、治療（例：某治療的成效）。</div></div>
+<div class="row"><div class="en">Construction of measurement instruments: develop &amp; test instruments (e.g., is a new scale more accurate than existing ones?).</div><div class="zh">建構量度工具：開發及測試工具（例：新量表是否比現有量表準確？）。</div></div>
+</div>
+<h4>Hypotheses｜假設</h4><div class="bi">
+<div class="row"><div class="en">Research question: How do teachers&#x27; encouragement affect children&#x27;s self-esteem? → Hypothesis: The more children are praised by teachers, the more self-esteem they will have.</div><div class="zh">研究問題：老師的鼓勵如何影響兒童自尊？→ 假設：兒童被老師讚得越多，自尊感越高。</div></div>
+<div class="row"><div class="en">Practice: RQ &#x27;How does peer support associate with students&#x27; motivation in school?&#x27; → e.g., &#x27;The more peer support students receive, the higher their school motivation.&#x27;</div><div class="zh">練習：研究問題「朋輩支持與學生學習動機有何關係？」→ 例：「學生得到的朋輩支持越多，學習動機越高。」</div></div>
+</div>
+<h4>Conceptualization &amp; Operationalization｜概念化與操作化</h4><div class="bi">
+<div class="row"><div class="en">Conceptualization: specifying abstract concepts; describes the indicators and dimensions of a concept (e.g., deviant behaviour = causing physical harm, talking out loud in class, underage drinking).</div><div class="zh">概念化：具體界定抽象概念；說明概念的指標同面向（例：偏差行為＝造成身體傷害、上堂大聲講嘢、未成年飲酒）。</div></div>
+<div class="row"><div class="en">Operationalization: specifies how a concept will be measured; a popular way is to use existing scales (e.g., hospital stay → days in hospital; heart rate → beats per minute; morale → questions on attitude/outlook).</div><div class="zh">操作化：說明概念如何量度；常用方法係用現成量表（例：住院 → 住院日數；心率 → 每分鐘心跳；士氣 → 問態度／前景的問題）。</div></div>
+</div>
+<h3 id="t4">Topic 4  Quantitative versus Qualitative Research<br>課題 4　量化與質性研究</h3><p><span class="tag tag-MC">MC｜選擇題</span></p>
+<h4>Quantitative vs. Qualitative data｜量化數據 vs 質性數據</h4><div class="bi">
+<div class="row"><div class="en">Quantitative: numbers-based, countable/measurable; how many, how much, how often; fixed and universal; measuring and counting; analysed with statistics.</div><div class="zh">量化：以數字為本、可數可量；多少、幾多、幾頻密；固定及普遍；量度與點算；用統計分析。</div></div>
+<div class="row"><div class="en">Qualitative: interpretation-based, descriptive, language; why, how, what happened behind behaviours; subjective and unique; interviewing and observing; analysed by grouping into categories and themes.</div><div class="zh">質性：以詮釋為本、描述性、與語言相關；行為背後的為何、如何、發生了甚麼；主觀及獨特；訪談與觀察；歸類成類別及主題分析。</div></div>
+<div class="row"><div class="en">Example (homelessness): Quantitative RQ – average age of homeless in HK; relationship between economic level and homeless prevalence. Qualitative RQ – experience of being homeless; what makes a person homeless.</div><div class="zh">例（無家者）：量化問題 — 香港無家者平均年齡；經濟水平與無家者比率的關係。質性問題 — 做無家者的經驗；甚麼令人變成無家者。</div></div>
+</div>
+<h4>Qualitative research｜質性研究</h4><div class="bi">
+<div class="row"><div class="en">Purpose: tap deeper meanings of human experiences; theoretically richer observations not easily reduced to numbers.</div><div class="zh">目的：發掘人類經驗的深層意義；理論上更豐富、難以化為數字的觀察。</div></div>
+<div class="row"><div class="en">Appropriate topics: not suitable for quantification (e.g., bereavement, feelings about divorce); behaviours best understood in natural settings (e.g., passers-by when someone seeks help).</div><div class="zh">合適題目：唔適合量化的（例：喪親經驗、離婚感受）；喺自然環境最能理解的行為（例：路人見到有人求助的反應）。</div></div>
+<div class="row"><div class="en">Qualitative interviewing: interviewer has a general plan, not a fixed set/order of questions; flexible, iterative, continuous.</div><div class="zh">質性訪談：訪問者有大致方向，但冇固定問題及次序；靈活、反覆、持續。</div></div>
+<div class="row"><div class="en">Focus groups: participants interviewed as a group; question several individuals systematically and simultaneously.</div><div class="zh">焦點小組：以小組形式訪問；可同時有系統地問幾個人。</div></div>
+</div>
+<h3 id="t5">Topic 5  Basic Statistics Concepts (incl. Tutorial: Data analysis)<br>課題 5　基本統計概念（包括導修：數據分析）</h3><p><span class="tag tag-MC">MC｜選擇題</span> <span class="tag tag-LAQ">Long answer｜長答</span></p>
+<h4>Variables｜變量</h4><div class="bi">
+<div class="row"><div class="en">Variable: characteristic that can have different values. Value: a number or category. Score: a particular person&#x27;s value on a variable.</div><div class="zh">變量：可以有唔同數值的特徵。數值：數字或類別。分數：某人在某變量上的數值。</div></div>
+<div class="row"><div class="en">Levels of measurement: Nominal (categories only); Ordinal (ranked, differences not precise); Interval (equal differences); Ratio (interval + true zero).</div><div class="zh">量度尺度：名義（只有類別）；順序（有排名，差距不精確）；等距（差距意義相同）；比率（等距＋真正零點）。</div></div>
+<div class="row"><div class="en">Independent variable (IV): explains others. Dependent variable (DV): explained by others (e.g., vitamin → life expectancy).</div><div class="zh">自變量（IV）：用嚟解釋其他變量。因變量（DV）：被解釋的變量（例：維他命 → 壽命）。</div></div>
+<div class="row"><div class="en">Mediating variable: explains the mechanism by which the IV affects the DV.</div><div class="zh">中介變量：解釋自變量如何影響因變量的機制。</div></div>
+<div class="row"><div class="en">Moderating variable: affects the strength or direction of the IV–DV relationship (e.g., psychological capital in humorous leadership → creativity).</div><div class="zh">調節變量：影響自變量與因變量關係的強度或方向（例：心理資本調節幽默領導 → 員工創意）。</div></div>
+<div class="row"><div class="en">Extraneous variable: may affect the IV–DV relationship. Controlled → control variable (e.g., lighting held constant). Not controlled → confounding variable (lighting varies and affects results).</div><div class="zh">外擾變量：可能影響自變量與因變量的關係。受控制 → 控制變量（例：燈光保持一致）。不受控制 → 混淆變量（燈光變化，影響結果）。</div></div>
+<div class="row"><div class="en">Categorical (nominal/qualitative) variable: categories (gender, fruit type). Numeric/continuous (quantitative) variable: numbers.</div><div class="zh">類別變量（名義／質性）：類別（性別、水果種類）。數值／連續變量（量化）：數字。</div></div>
+</div>
+<h4>Correlation &amp; Simple Linear Regression｜相關與簡單線性回歸</h4><div class="bi">
+<div class="row"><div class="en">Correlation: relationship between scores on two equal-interval numeric variables (e.g., children&#x27;s height and academic performance).</div><div class="zh">相關：兩個等距數值變量分數之間的關係（例：兒童身高與學業成績）。</div></div>
+<div class="row"><div class="en">Regression: predicting one variable from another (e.g., can academic performance predict well-being?). Equation: Ŷ = a + bX.</div><div class="zh">回歸：用一個變量預測另一個（例：學業成績能否預測幸福感？）。方程：Ŷ = a + bX。</div></div>
+<div class="row"><div class="en">a = regression constant (Y-intercept when X = 0); b = regression coefficient / slope (change in Y per one-unit change in X).</div><div class="zh">a＝回歸常數（X＝0 時的 Y 截距）；b＝回歸係數／斜率（X 每增加一單位，Y 的變化）。</div></div>
+<div class="row"><div class="en">Example: a = 8.3, b = −1.1 → 0 study hours predicts 8.3 wrong answers; each extra study hour reduces wrong answers by 1.1.</div><div class="zh">例：a＝8.3，b＝−1.1 → 溫書 0 小時預計答錯 8.3 題；每多溫 1 小時，答錯減少 1.1 題。</div></div>
+</div>
+<h4>t-tests &amp; ANOVA｜t 檢定與變異數分析（ANOVA）</h4><div class="bi">
+<div class="row"><div class="en">t-test: compares means.</div><div class="zh">t 檢定：比較平均數。</div></div>
+<div class="row"><div class="en">One-sample t-test: sample mean vs. known population mean (unknown variance) (e.g., children not attending nursery vs. children in general on social skills).</div><div class="zh">單一樣本 t 檢定：樣本平均數 vs 已知人口平均數（變異數未知）（例：無讀幼兒園的小朋友 vs 一般小朋友的社交能力）。</div></div>
+<div class="row"><div class="en">Paired-samples (dependent means) t-test: two scores from the same people, e.g., before vs. after a course (within-subject).</div><div class="zh">配對樣本（相依平均數）t 檢定：同一批人的兩個分數，例：課程前後（組內）。</div></div>
+<div class="row"><div class="en">Independent-samples t-test: means of two separate groups (e.g., mean IQ of two groups).</div><div class="zh">獨立樣本 t 檢定：兩個獨立組別的平均數（例：兩組人的平均智商）。</div></div>
+<div class="row"><div class="en">Types of analysis: Comparison between groups/conditions (means, medians, proportions) → t-tests, ANOVA; Relationship between variables → correlation, regression. Choose by the types of IV and DV (decision tree in tutorial).</div><div class="zh">分析類型：組別／條件之間比較（平均數、中位數、比例）→ t 檢定、ANOVA；變量之間的關係 → 相關、回歸。按自變量同因變量的類型選擇（見導修決策樹）。</div></div>
+</div>
+<h3 id="t6">Topic 6  Research Design: Observation<br>課題 6　研究設計：觀察法</h3><p><span class="tag tag-MC">MC｜選擇題</span> <span class="tag tag-SAQ">Short answer｜短答</span></p>
+<h4>Sampling Behaviour｜行為抽樣</h4><div class="bi">
+<div class="row"><div class="en">When a complete record is impossible, obtain a representative sample of behaviour; how behaviour is sampled affects generalization → external validity (generalizing to other populations, settings, conditions).</div><div class="zh">無法完整記錄時，就要抽取有代表性的行為樣本；抽樣方法影響結果能否推廣 → 外在效度（推廣到其他人口、環境、情況）。</div></div>
+<div class="row"><div class="en">Time sampling: choose time intervals (systematic, random or both), e.g., mornings only, every 2 hours, or random times.</div><div class="zh">時間抽樣：揀選觀察時段（有系統、隨機或兩者），例：只觀察早上、每 2 小時一次、隨機時間。</div></div>
+<div class="row"><div class="en">Event sampling: record predefined events whenever they occur; useful for infrequent or unpredictable events, e.g., reactions to a school play.</div><div class="zh">事件抽樣：預先界定的事件一發生就記錄；適合罕見或難預測的事件，例：學生睇話劇的反應。</div></div>
+<div class="row"><div class="en">Situation sampling: observe in as many locations/circumstances as possible, e.g., learning behaviour at school and at home.</div><div class="zh">情境抽樣：盡量喺唔同地點／情況觀察，例：學校同屋企的學習行為。</div></div>
+</div>
+<h4>Observational Methods  ★SAQ｜觀察方法　★短答重點</h4><div class="bi">
+<div class="row"><div class="en">Direct observation without intervention – Naturalistic observation: describe behaviour as it normally occurs and examine relationships among variables.</div><div class="zh">無介入的直接觀察 — 自然觀察：描述行為平常的樣子，並探討變量之間的關係。</div></div>
+<div class="row"><div class="en">Direct observation with intervention – Participant observation: observer actively participates in the situation.</div><div class="zh">有介入的直接觀察 — 參與觀察：觀察者主動參與該情境。</div></div>
+<div class="row"><div class="en">Structured observation: researcher intervenes to cause an event or &#x27;set up&#x27; a situation so events are easier to record.</div><div class="zh">結構化觀察：研究者介入引發事件或「佈置」情境，方便記錄。</div></div>
+<div class="row"><div class="en">Field experiment: manipulate one or more IVs in a natural setting to determine the effect on behaviour.</div><div class="zh">實地實驗：喺自然環境操弄一個或多個自變量，以確定對行為的影響。</div></div>
+<div class="row"><div class="en">Indirect observation: examine physical traces (traces of human activity in the environment) and archival records.</div><div class="zh">間接觀察：檢視物理痕跡（環境中人類活動留下的痕跡）同檔案紀錄。</div></div>
+</div>
+<h4>Analysis of Observational Data｜觀察數據分析</h4><div class="bi">
+<div class="row"><div class="en">Qualitative: narrative records → data reduction by coding and categorizing; archival records → content analysis (identify source, sample sections, code units of analysis).</div><div class="zh">質性：敘述紀錄 → 透過編碼及分類精簡數據；檔案紀錄 → 內容分析（確定來源、抽取段落、為分析單位編碼）。</div></div>
+<div class="row"><div class="en">Coding example (student stress): review data → create codes (academic pressure, social support, sleep deprivation, mindfulness) → group into themes (stress triggers, coping mechanisms).</div><div class="zh">編碼例子（學生壓力）：審閱數據 → 建立編碼（學業壓力、社會支持、睡眠不足、靜觀）→ 歸納主題（壓力來源、應對方法）。</div></div>
+<div class="row"><div class="en">Quantitative: numerical summary with descriptive statistics (frequency counts, means, standard deviations).</div><div class="zh">量化：用描述統計作數字摘要（次數、平均數、標準差）。</div></div>
+</div>
+<h4>Issues in Observational Research  ★SAQ｜觀察研究的問題　★短答重點</h4><div class="bi">
+<div class="row"><div class="en">Reactivity: the observer&#x27;s presence changes participants&#x27; behaviour because they know they are observed. Control by: concealing the observer, adaptation (habituation, desensitization), indirect observation (physical traces, archival records).</div><div class="zh">反應性：參加者知道被觀察而改變行為。控制方法：隱藏觀察者、適應（習慣化、減敏）、間接觀察（物理痕跡、檔案紀錄）。</div></div>
+<div class="row"><div class="en">Observer bias: researchers&#x27; biases determine which behaviours are observed; expectations influence observation and recording. Reduce by: recognizing it may be present; keeping observers &#x27;blind&#x27; to goals and hypotheses.</div><div class="zh">觀察者偏差：研究者偏見決定觀察邊啲行為；期望影響觀察及記錄。減少方法：意識到偏差可能存在；令觀察者不知道研究目的同假設（「盲」）。</div></div>
+</div>
+<h3 id="t7">Topic 7  Research Design: Questionnaire (Survey)<br>課題 7　研究設計：問卷（調查）</h3><p><span class="tag tag-MC">MC｜選擇題</span> <span class="tag tag-SAQ">Short answer｜短答</span> <span class="tag tag-LAQ">Long answer｜長答</span></p>
+<h4>Sampling Methods in Survey Research  ★SAQ｜調查研究的抽樣方法　★短答重點</h4><div class="bi">
+<div class="row"><div class="en">Population: all cases of interest (e.g., all university students). Sampling frame: specific list of population members used to select a subset (e.g., registrar&#x27;s list). Sample: subset drawn from the frame (e.g., 100 students).</div><div class="zh">人口（母體）：所有關注對象（例：所有大學生）。抽樣框：用嚟抽樣的人口名單（例：註冊處學生名單）。樣本：從抽樣框抽出的子集（例：100 名學生）。</div></div>
+<div class="row"><div class="en">Probability sampling: everyone has an equal chance of selection (random selection) → representative sample. Non-probability: not everyone has an equal chance.</div><div class="zh">概率抽樣：每人被選機會均等（隨機抽樣）→ 有代表性樣本。非概率抽樣：每人被選機會不均等。</div></div>
+<div class="row"><div class="en">Probability methods*: Simple random – randomly choose from the population. Systematic – select at fixed intervals (e.g., every 10th member). Stratified – divide into distinct units (occupation, age group), draw random samples from each. Cluster – divide into groups that are externally homogeneous but internally heterogeneous (each cluster is a mini-population).</div><div class="zh">概率抽樣方法*：簡單隨機 — 從人口隨機抽取。系統抽樣 — 按固定間距抽（例：每第 10 人）。分層抽樣 — 按特徵（職業、年齡組）分層，每層隨機抽。整群抽樣 — 分成外部同質、內部異質的群組（每群都係人口的縮影）。</div></div>
+<div class="row"><div class="en">Non-probability methods*: Convenience – whoever is conveniently available. Purposive – select by specific criteria/purpose. Quota – divide into units but not everyone has equal chance. Snowball – participants help recruit future participants.</div><div class="zh">非概率抽樣方法*：方便抽樣 — 揀方便找到的人。目的抽樣 — 按特定準則／目的揀選。配額抽樣 — 分組但每人被選機會不均等。滾雪球 — 由參加者介紹新參加者。</div></div>
+</div>
+<h4>Survey Methods  ★SAQ｜調查方法　★短答重點</h4><div class="bi">
+<div class="row"><div class="en">Mail surveys: quick and convenient; response rate bias (non-return) affects representativeness.</div><div class="zh">郵寄問卷：快捷方便；回應率偏差（唔交回）影響代表性。</div></div>
+<div class="row"><div class="en">Personal interviews: more control over administration; costly; interviewer bias (inaccurate recording or guiding responses).</div><div class="zh">面對面訪問：對施測過程控制較多；成本高；訪問者偏差（記錄不準或引導答案）。</div></div>
+<div class="row"><div class="en">Telephone interviews: useful for brief surveys; selection bias (only people with phones); interviewer bias remains.</div><div class="zh">電話訪問：適合簡短調查；選擇偏差（只限有電話的人）；仍有訪問者偏差。</div></div>
+<div class="row"><div class="en">Internet surveys: efficient, low cost, large &amp; diverse samples; possible response rate bias, selection bias, lack of control over research environment.</div><div class="zh">網上問卷：有效率、低成本、樣本大而多元；可能有回應率偏差、選擇偏差、無法控制作答環境。</div></div>
+</div>
+<h4>Survey-Research Designs  ★SAQ ★LAQ｜調查研究設計　★短答 ★長答重點</h4><div class="bi">
+<div class="row"><div class="en">Cross-sectional design: one or more samples drawn at ONE time; suits description and prediction (e.g., 403 students completed an online survey once; comparing stress across age groups on the same day).</div><div class="zh">橫斷面設計：喺「同一時間」抽取一個或多個樣本；適合描述及預測（例：403 名大學生做一次網上問卷；同一日比較不同年齡組的壓力）。</div></div>
+<div class="row"><div class="en">Longitudinal design: the SAME sample surveyed more than once over time; examines change in individuals; suits assessing effects of naturally occurring events (e.g., N = 654 surveyed in 1982, 1992, 2002; same children at ages 5, 10, 15).</div><div class="zh">縱向設計：「同一批」樣本喺唔同時間調查多於一次；可檢視個人轉變；適合評估自然發生事件的影響（例：654 人於 1982、1992、2002 年作答；同一批兒童 5、10、15 歲時評估）。</div></div>
+<div class="row"><div class="en">Successive independent samples design: series of cross-sectional surveys over time with DIFFERENT samples; same questions; samples from the same population; describes population-level change (e.g., YFCY survey yearly since 1966; climate attitudes 2020/2023/2026).</div><div class="zh">連續獨立樣本設計：喺唔同時間做一系列橫斷面調查，每次用「不同」樣本；問題相同；樣本來自同一人口；描述人口層面的轉變（例：YFCY 自 1966 年每年調查；2020／2023／2026 年氣候態度調查）。</div></div>
+</div>
+<h4>Questionnaires, Reliability &amp; Validity  (LAQ: measuring variables)｜問卷、信度與效度（長答：量度變量）</h4><div class="bi">
+<div class="row"><div class="en">Questionnaire: most common survey instrument (others: interviews, observation checklists, tests, archival records). Suits demographics and preferences/attitudes. Self-report measures assess judgments on scales and individual differences.</div><div class="zh">問卷：最常用的調查工具（其他：訪問、觀察清單、測驗、檔案紀錄）。適合量度人口特徵及喜好／態度。自陳量表評估對項目的判斷及個人差異。</div></div>
+<div class="row"><div class="en">Reliability = consistency. Internal consistency (items measure the same construct; split-half method, Cronbach&#x27;s alpha); Test-retest (same test, same group, different times); Interrater/interobserver (agreement between observers).</div><div class="zh">信度＝一致性。內部一致性（題目量度同一構念；折半法、Cronbach&#x27;s α）；重測信度（同一測驗、同一批人、不同時間）；評分者間信度（不同觀察者評分一致）。</div></div>
+<div class="row"><div class="en">Validity = does it measure what it intends to? Face (appears to measure it); Content (covers the range of meanings); Criterion-related (relates to an external criterion, e.g., test vs. actual sales); Construct (convergent: correlates with similar constructs; discriminant: weak/no correlation with unrelated constructs); Factorial (number of constructs and item structure as intended).</div><div class="zh">效度＝是否量度到想量度的東西？表面效度（睇落似量度該概念）；內容效度（涵蓋概念全部意思）；效標關聯效度（與外在效標相關，例：測驗分 vs 實際銷售額）；構念效度（聚合：與相似構念高相關；區分：與無關構念低或無相關）；因素效度（構念數目及題目結構符合設計）。</div></div>
+</div>
+<h4>Issues in Survey Research｜調查研究的問題</h4><div class="bi">
+<div class="row"><div class="en">Social desirability: respondents answer as they &#x27;should&#x27; rather than as they actually believe; check accuracy with archival data or behavioural observation (e.g., bystander effect: people said others&#x27; presence would not affect helping).</div><div class="zh">社會期許：受訪者按「應該」而非真實想法作答；可用檔案資料或行為觀察核對（例：旁觀者效應，受訪者話旁人唔會影響佢幫人）。</div></div>
+<div class="row"><div class="en">Correlation ≠ causation: surveys meet description &amp; prediction goals but cannot determine cause; combine with a multimethod approach.</div><div class="zh">相關 ≠ 因果：調查可達到描述及預測目標，但無法確定因果；可配合多種方法。</div></div>
+<div class="row"><div class="en">Conditions for causal inference: (1) Time order – cause precedes effect; (2) Covariation – as A changes, B changes; (3) Elimination of plausible alternative causes.</div><div class="zh">因果推論條件：(1) 時間次序 — 因先於果；(2) 共變 — A 變 B 都變；(3) 排除其他可能解釋。</div></div>
+</div>
+<h3 id="t8">Topic 8  Research Design: Experiment<br>課題 8　研究設計：實驗</h3><p><span class="tag tag-MC">MC｜選擇題</span> <span class="tag tag-SAQ">Short answer｜短答</span> <span class="tag tag-LAQ">Long answer｜長答</span></p>
+<h4>Independent Groups Designs (between-subjects)  ★SAQ ★LAQ｜獨立組別設計（組間設計）　★短答 ★長答重點</h4><div class="bi">
+<div class="row"><div class="en">Each group of participants is assigned to a different condition/level of the IV (e.g., fast music group vs. slow music group).</div><div class="zh">每組參加者被分配到自變量的不同條件／水平（例：快歌組 vs 慢歌組）。</div></div>
+<div class="row"><div class="en">Random groups design: most effective; random assignment balances individual differences and forms comparable groups. Logic: groups similar at start → treated the same except the IV → any DV difference is due to the IV.</div><div class="zh">隨機組別設計：最有效；隨機分配平衡個人差異，形成可比較的組別。邏輯：開始時各組相若 → 除自變量外處理相同 → 因變量差異只能歸因於自變量。</div></div>
+<div class="row"><div class="en">Noise example: random assignment to noise vs. no noise; lighting/temperature/room size held constant; noise group scored lower → can conclude noise causes lower scores because it manipulated the IV, held conditions constant, and balanced individual differences.</div><div class="zh">噪音例子：隨機分配到有噪音／冇噪音組；燈光、溫度、房間大小保持一致；噪音組分數較低 → 可推論噪音導致分數下降，因為操弄了自變量、保持其他條件一致、平衡了個人差異。</div></div>
+<div class="row"><div class="en">Matched groups design: when too few participants; match on a matching variable (e.g., pre-test DV), then randomly assign (e.g., caffeine study matched on baseline cognitive scores).</div><div class="zh">配對組別設計：參加者太少時使用；先按配對變量（例：前測因變量）配對，再隨機分配（例：咖啡因研究按基線認知分數配對）。</div></div>
+<div class="row"><div class="en">Natural groups design: subject variables (age, gender, personality) are selected, not manipulated; NO causal inference because pre-existing group differences are alternative explanations; supports description &amp; prediction (e.g., introverts vs. extroverts on stress).</div><div class="zh">自然組別設計：選取而非操弄被試變量（年齡、性別、性格）；「不能」作因果推論，因為組別原有差異可作其他解釋；只支持描述及預測（例：內向 vs 外向者的壓力）。</div></div>
+</div>
+<h4>Repeated Measures Designs (within-subjects)  ★LAQ｜重複測量設計（組內設計）　★長答重點</h4><div class="bi">
+<div class="row"><div class="en">Each participant takes part in ALL conditions (e.g., memory test after 8, 4 and 0 hours of sleep).</div><div class="zh">每位參加者參與「所有」條件（例：睡 8、4、0 小時後做記憶測驗）。</div></div>
+<div class="row"><div class="en">Practice effect: performance improves with repeated exposure/familiarity. Fatigue effect: performance worsens due to tiredness or reduced motivation. Both threaten internal validity.</div><div class="zh">練習效應：重複接觸／熟習令表現進步。疲勞效應：疲倦或動機下降令表現變差。兩者都威脅內在效度。</div></div>
+<div class="row"><div class="en">Counterbalancing: vary the order of conditions so practice effects are distributed equally (e.g., half do C1→C2, half C2→C1); effects are balanced, not eliminated.</div><div class="zh">平衡次序（counterbalancing）：調換條件次序，令練習效應平均分佈（例：一半人 C1→C2，一半人 C2→C1）；效應被平衡而非消除。</div></div>
+<div class="row"><div class="en">Complete design: each condition given to each participant several times in different orders. Incomplete design: each condition given once; order varies across participants.</div><div class="zh">完全設計：每位參加者多次接受每個條件，次序不同。不完全設計：每個條件只做一次，次序在參加者之間變化。</div></div>
+</div>
+<h4>Complex Designs  ★SAQ｜複合設計　★短答重點</h4><div class="bi">
+<div class="row"><div class="en">More than one IV; number of conditions = product of levels (2 × 2 = 4; 3 × 2 = 6; 2 × 2 × 2 = 8; 2 × 2 × 3 = 12; 3 × 3 = 9). Each IV can be independent groups or repeated measures.</div><div class="zh">多於一個自變量；條件數目＝各自變量水平相乘（2×2＝4；3×2＝6；2×2×2＝8；2×2×3＝12；3×3＝9）。每個自變量可用獨立組別或重複測量。</div></div>
+<div class="row"><div class="en">2 × 2 example: sleep duration (short/long) × social support (absent/present) on stress → 4 conditions: short/absent, short/present, long/absent, long/present.</div><div class="zh">2×2 例子：睡眠時間（短／長）× 社會支持（無／有）對壓力的影響 → 4 個條件：短／無、短／有、長／無、長／有。</div></div>
+<div class="row"><div class="en">Main effect: overall effect of each IV, regardless of the other IV (differences among level averages collapsed across the other IV), e.g., longer sleep → lower stress overall.</div><div class="zh">主效應：每個自變量的整體效應，不論另一個自變量的條件（將另一自變量合併後比較各水平平均數），例：整體而言睡得長壓力較低。</div></div>
+<div class="row"><div class="en">Interaction effect: the effect of one IV differs depending on the level of another IV, e.g., longer sleep reduces stress only when social support is present (non-parallel lines in a graph).</div><div class="zh">交互作用：一個自變量的效應視乎另一自變量的水平而不同，例：只有在有社會支持時，睡得長先會減壓（圖中線條不平行）。</div></div>
+</div>
+<h3 id="t9">Topic 9  Research Design: Single Case Design<br>課題 9　研究設計：單一個案設計</h3><p><span class="tag tag-MC">MC｜選擇題</span></p>
+<h4>Single-Case Experimental Designs｜單一個案實驗設計</h4><div class="bi">
+<div class="row"><div class="en">Also called &#x27;small-n designs&#x27;: one or a few participants; baseline behaviour is measured before introducing the IV (usually an intervention).</div><div class="zh">又稱「小 n 設計」：一個或少數參加者；引入自變量（通常係介入）前先量度基線行為。</div></div>
+<div class="row"><div class="en">Baseline phase (A) functions as the control group; intervention phase (B) introduces the IV. X = introduction of IV; O = observation of DV.</div><div class="zh">基線期（A）等同控制組；介入期（B）引入自變量。X＝引入自變量；O＝觀察／量度因變量。</div></div>
+<div class="row"><div class="en">Multiple measurement points identify stable trends; changes that coincide only with introduction/withdrawal of the IV support causation. Usually 5–10 points, depending on how soon a trend appears.</div><div class="zh">多個量度點用嚟找出穩定趨勢；只在引入／撤走自變量時出現的變化，支持因果關係。通常 5–10 個量度點，視乎趨勢幾快出現。</div></div>
+<div class="row"><div class="en">AB design: baseline then intervention (an improving baseline makes conclusions weaker).</div><div class="zh">AB 設計：基線後介入（若基線本身已在改善，結論較弱）。</div></div>
+<div class="row"><div class="en">ABA design: baseline – intervention – withdrawal/follow-up; ABAB design: reintroduces the intervention for stronger evidence.</div><div class="zh">ABA 設計：基線—介入—撤回／跟進；ABAB 設計：再次引入介入，證據更強。</div></div>
+<div class="row"><div class="en">Multiple-baseline designs: intervention introduced at different time points across individuals, behaviours, or settings.</div><div class="zh">多重基線設計：喺唔同時間點引入介入，可跨個人、跨行為或跨情境。</div></div>
+</div>
+<h2 id="mock">Part C　Mock Exam｜模擬試卷</h2>
+<p>2 hours · closed book · 100%｜2 小時 · 閉卷 · 總分 100%<br>Section A 30 MC × 1.5% = 45%｜Section B 3 SAQ × 10% = 30%｜Section C 1 LAQ = 25%</p>
+<h3>Section A　Multiple-choice (45%)｜甲部　選擇題</h3><p class='muted'>揀晒之後撳最底「對答案」，會即時顯示分數同解釋。</p>
+<div class="mcq" data-ans="B"><div class="q">1. Which core principle of the scientific method states that scientific knowledge is not absolute and is always open to revision?</div><div class="qzh">科學方法哪一個核心原則指出科學知識並非絕對、可隨時修正？</div>
+<label><input type="radio" name="q1" value="A">A. Replication　可重複性</label>
+<label><input type="radio" name="q1" value="B">B. Tentative　暫定性</label>
+<label><input type="radio" name="q1" value="C">C. Transparency　透明度</label>
+<label><input type="radio" name="q1" value="D">D. Objectivity　客觀性</label>
+<div class="fb">答案 Answer: <b>B</b>　Tentative 暫定性：新證據可以改變或完善理論（牛頓 → 愛因斯坦）。</div></div>
+<div class="mcq" data-ans="C"><div class="q">2. A researcher only notices cases that support their belief and ignores cases that contradict it. This is an example of:</div><div class="qzh">研究者只留意支持自己信念的個案，忽略相反的個案。這是哪一種不科學的探究？</div>
+<label><input type="radio" name="q2" value="A">A. Overgeneralization　過度概括</label>
+<label><input type="radio" name="q2" value="B">B. Pseudoscience　偽科學</label>
+<label><input type="radio" name="q2" value="C">C. Selective observation　選擇性觀察</label>
+<label><input type="radio" name="q2" value="D">D. Replication　可重複性</label>
+<div class="fb">答案 Answer: <b>C</b>　Selective observation 選擇性觀察：只睇到符合期望的資料。</div></div>
+<div class="mcq" data-ans="D"><div class="q">3. Which goal of the scientific method aims to identify the cause(s) of a phenomenon?</div><div class="qzh">科學方法哪一個目標旨在找出現象的原因？</div>
+<label><input type="radio" name="q3" value="A">A. Description　描述</label>
+<label><input type="radio" name="q3" value="B">B. Prediction　預測</label>
+<label><input type="radio" name="q3" value="C">C. Application　應用</label>
+<label><input type="radio" name="q3" value="D">D. Explanation　解釋</label>
+<div class="fb">答案 Answer: <b>D</b>　Explanation 解釋＝找出原因；Prediction 只靠相關作預測。</div></div>
+<div class="mcq" data-ans="A"><div class="q">4. Neither the researcher nor the readers of the findings can link a given response to a given respondent. This describes:</div><div class="qzh">研究者及讀者都無法把某個答案對應到某位受訪者。這是指：</div>
+<label><input type="radio" name="q4" value="A">A. Anonymity　匿名</label>
+<label><input type="radio" name="q4" value="B">B. Confidentiality　保密</label>
+<label><input type="radio" name="q4" value="C">C. Debriefing　事後解說</label>
+<label><input type="radio" name="q4" value="D">D. Informed consent　知情同意</label>
+<div class="fb">答案 Answer: <b>A</b>　Anonymity 匿名：連研究者都認唔出；Confidentiality 保密：研究者認得出但唔公開。</div></div>
+<div class="mcq" data-ans="B"><div class="q">5. A study whose procedures are similar to those participants experience in everyday life is described as:</div><div class="qzh">研究程序與參加者日常生活經歷相若，稱為：</div>
+<label><input type="radio" name="q5" value="A">A. At risk　有風險</label>
+<label><input type="radio" name="q5" value="B">B. Minimal risk　最低風險</label>
+<label><input type="radio" name="q5" value="C">C. Deception　欺騙</label>
+<label><input type="radio" name="q5" value="D">D. Risk/benefit ratio　風險／效益比</label>
+<div class="fb">答案 Answer: <b>B</b>　Minimal risk 最低風險的定義。</div></div>
+<div class="mcq" data-ans="C"><div class="q">6. A researcher wants to study 6-year-old children, who cannot provide legal consent. What should the researcher do?</div><div class="qzh">研究者想研究無法作法律同意的 6 歲兒童，應該怎樣做？</div>
+<label><input type="radio" name="q6" value="A">A. Skip consent because children are minimal risk　因為兒童屬最低風險，所以不用同意</label>
+<label><input type="radio" name="q6" value="B">B. Only debrief the children afterwards　只在事後向兒童解說</label>
+<label><input type="radio" name="q6" value="C">C. Seek the children&#x27;s assent and obtain informed consent from parents or legal guardians　取得兒童的贊同，並由家長或法定監護人簽知情同意</label>
+<label><input type="radio" name="q6" value="D">D. Use deception so that children behave naturally　使用欺騙令兒童表現自然</label>
+<div class="fb">答案 Answer: <b>C</b>　無法作法律同意時：盡量取得本人 assent＋家長／監護人 informed consent。</div></div>
+<div class="mcq" data-ans="D"><div class="q">7. Which committee reviews research conducted with animals to ensure that animals are treated humanely?</div><div class="qzh">哪個委員會審查動物研究，確保動物得到人道對待？</div>
+<label><input type="radio" name="q7" value="A">A. Institutional Review Board (IRB)　機構審查委員會（IRB）</label>
+<label><input type="radio" name="q7" value="B">B. Peer review panel　同儕評審小組</label>
+<label><input type="radio" name="q7" value="C">C. Human Research Ethics Committee　人類研究倫理委員會</label>
+<label><input type="radio" name="q7" value="D">D. Institutional Animal Care and Use Committee (IACUC)　動物護理及使用委員會（IACUC）</label>
+<div class="fb">答案 Answer: <b>D</b>　IACUC 審查動物研究；IRB 審查人類研究。</div></div>
+<div class="mcq" data-ans="A"><div class="q">8. &quot;Is the new &#x27;Social Withdrawal Scale&#x27; reliable in measuring isolation in teens?&quot; The purpose of this study is:</div><div class="qzh">「新的『社交退縮量表』量度青少年孤立感是否可靠？」這個研究的目的是：</div>
+<label><input type="radio" name="q8" value="A">A. Construction of measurement instruments　建構量度工具</label>
+<label><input type="radio" name="q8" value="B">B. Exploration　探索</label>
+<label><input type="radio" name="q8" value="C">C. Evaluation　評估</label>
+<label><input type="radio" name="q8" value="D">D. Prediction　預測</label>
+<div class="fb">答案 Answer: <b>A</b>　開發及測試量度工具＝Construction of measurement instruments。</div></div>
+<div class="mcq" data-ans="B"><div class="q">9. Specifying HOW a concept will be measured (e.g., &#x27;hospital stay&#x27; measured as days spent in hospital) is called:</div><div class="qzh">說明概念「如何」量度（例：以住院日數量度「住院」）稱為：</div>
+<label><input type="radio" name="q9" value="A">A. Conceptualization　概念化</label>
+<label><input type="radio" name="q9" value="B">B. Operationalization　操作化</label>
+<label><input type="radio" name="q9" value="C">C. Hypothesizing　建立假設</label>
+<label><input type="radio" name="q9" value="D">D. Literature review　文獻回顧</label>
+<div class="fb">答案 Answer: <b>B</b>　Operationalization 操作化＝怎樣量度；Conceptualization 概念化＝界定指標及面向。</div></div>
+<div class="mcq" data-ans="C"><div class="q">10. Which sequence correctly shows the early steps of the research process?</div><div class="qzh">以下哪個次序正確顯示研究流程的初期步驟？</div>
+<label><input type="radio" name="q10" value="A">A. Topic → Hypothesis → Purpose → Literature review → Research question　選題 → 假設 → 目的 → 文獻回顧 → 研究問題</label>
+<label><input type="radio" name="q10" value="B">B. Purpose → Topic → Literature review → Research question → Hypothesis　目的 → 選題 → 文獻回顧 → 研究問題 → 假設</label>
+<label><input type="radio" name="q10" value="C">C. Topic → Purpose → Research question → Literature review → Hypothesis　選題 → 目的 → 研究問題 → 文獻回顧 → 假設</label>
+<label><input type="radio" name="q10" value="D">D. Research question → Topic → Purpose → Hypothesis → Literature review　研究問題 → 選題 → 目的 → 假設 → 文獻回顧</label>
+<div class="fb">答案 Answer: <b>C</b>　課堂流程：Topic → Purpose → Research question → Literature review → Hypothesis。</div></div>
+<div class="mcq" data-ans="A"><div class="q">11. Which of the following is a characteristic of qualitative data?</div><div class="qzh">以下哪一項是質性數據的特徵？</div>
+<label><input type="radio" name="q11" value="A">A. Analysed by grouping the data into categories and themes　透過歸類成類別及主題作分析</label>
+<label><input type="radio" name="q11" value="B">B. Tells us how many, how much or how often　告訴我們多少、幾多、幾頻密</label>
+<label><input type="radio" name="q11" value="C">C. Fixed and universal　固定及普遍</label>
+<label><input type="radio" name="q11" value="D">D. Analysed using statistical analysis　用統計方法分析</label>
+<div class="fb">答案 Answer: <b>A</b>　B、C、D 都係量化數據特徵。</div></div>
+<div class="mcq" data-ans="D"><div class="q">12. Which of the following is a QUALITATIVE research question about homelessness?</div><div class="qzh">以下哪一條是關於無家者的「質性」研究問題？</div>
+<label><input type="radio" name="q12" value="A">A. What is the average age of homeless people in Hong Kong?　香港無家者的平均年齡是多少？</label>
+<label><input type="radio" name="q12" value="B">B. What is the relationship between economic level and homeless prevalence?　經濟水平與無家者比率有何關係？</label>
+<label><input type="radio" name="q12" value="C">C. What percentage of homeless people are over 60?　多少百分比的無家者超過 60 歲？</label>
+<label><input type="radio" name="q12" value="D">D. What is the experience of being homeless?　做無家者的經驗是怎樣的？</label>
+<div class="fb">答案 Answer: <b>D</b>　問「經驗」、「為何」、「如何」屬質性問題。</div></div>
+<div class="mcq" data-ans="B"><div class="q">13. A method in which participants are interviewed as a group, allowing the interviewer to question several individuals systematically and simultaneously, is:</div><div class="qzh">以小組形式訪問參加者、可同時有系統地提問多人的方法是：</div>
+<label><input type="radio" name="q13" value="A">A. Qualitative interviewing　質性訪談</label>
+<label><input type="radio" name="q13" value="B">B. Focus group　焦點小組</label>
+<label><input type="radio" name="q13" value="C">C. Telephone interview　電話訪問</label>
+<label><input type="radio" name="q13" value="D">D. Structured observation　結構化觀察</label>
+<div class="fb">答案 Answer: <b>B</b>　Focus group 焦點小組。</div></div>
+<div class="mcq" data-ans="C"><div class="q">14. What distinguishes a ratio variable from an interval variable?</div><div class="qzh">比率變量與等距變量的分別在於：</div>
+<label><input type="radio" name="q14" value="A">A. Ratio variables are categorical only　比率變量只有類別</label>
+<label><input type="radio" name="q14" value="B">B. Ratio variables have ranked order but imprecise differences　比率變量有排名但差距不精確</label>
+<label><input type="radio" name="q14" value="C">C. Ratio variables have a true zero point　比率變量有真正零點</label>
+<label><input type="radio" name="q14" value="D">D. Ratio variables cannot be measured numerically　比率變量不能以數字量度</label>
+<div class="fb">答案 Answer: <b>C</b>　Ratio＝Interval＋true zero point。</div></div>
+<div class="mcq" data-ans="D"><div class="q">15. When studying background music&#x27;s effect on concentration, the room lighting varies between sessions and is not controlled. Lighting is a:</div><div class="qzh">研究背景音樂對專注力的影響時，房間燈光每次不同且沒有控制。燈光屬於：</div>
+<label><input type="radio" name="q15" value="A">A. Control variable　控制變量</label>
+<label><input type="radio" name="q15" value="B">B. Mediating variable　中介變量</label>
+<label><input type="radio" name="q15" value="C">C. Dependent variable　因變量</label>
+<label><input type="radio" name="q15" value="D">D. Confounding variable　混淆變量</label>
+<div class="fb">答案 Answer: <b>D</b>　未受控制的外擾變量＝confounding variable 混淆變量。</div></div>
+<div class="mcq" data-ans="A"><div class="q">16. In the regression equation Ŷ = 8.3 − 1.1X (X = study hours, Y = number of wrong answers), what does −1.1 mean?</div><div class="qzh">回歸方程 Ŷ = 8.3 − 1.1X（X＝溫習小時，Y＝答錯題數）中，−1.1 代表：</div>
+<label><input type="radio" name="q16" value="A">A. Each additional study hour predicts 1.1 fewer wrong answers　每多溫習 1 小時，預計少答錯 1.1 題</label>
+<label><input type="radio" name="q16" value="B">B. A person who studies 0 hours is predicted to have 1.1 wrong answers　溫習 0 小時的人預計答錯 1.1 題</label>
+<label><input type="radio" name="q16" value="C">C. The correlation between X and Y is −1.1　X 與 Y 的相關係數是 −1.1</label>
+<label><input type="radio" name="q16" value="D">D. The regression constant　回歸常數</label>
+<div class="fb">答案 Answer: <b>A</b>　b（斜率）＝X 每增加 1 單位 Y 的變化；8.3 先係常數 a。</div></div>
+<div class="mcq" data-ans="B"><div class="q">17. A group of participants&#x27; presentation skills are measured before and after a course. Which test compares the two means?</div><div class="qzh">同一批參加者在課程前後量度簡報能力，應用哪種檢定比較兩個平均數？</div>
+<label><input type="radio" name="q17" value="A">A. One-sample t-test　單一樣本 t 檢定</label>
+<label><input type="radio" name="q17" value="B">B. Paired-samples (dependent means) t-test　配對樣本（相依平均數）t 檢定</label>
+<label><input type="radio" name="q17" value="C">C. Independent-samples t-test　獨立樣本 t 檢定</label>
+<label><input type="radio" name="q17" value="D">D. Correlation　相關分析</label>
+<div class="fb">答案 Answer: <b>B</b>　同一批人兩個分數＝paired / dependent means t-test。</div></div>
+<div class="mcq" data-ans="C"><div class="q">18. Observing and recording predefined behaviours whenever they occur, useful when the behaviour is infrequent or unpredictable, is:</div><div class="qzh">預先界定的行為一發生就觀察記錄，適合罕見或難預測行為，稱為：</div>
+<label><input type="radio" name="q18" value="A">A. Time sampling　時間抽樣</label>
+<label><input type="radio" name="q18" value="B">B. Situation sampling　情境抽樣</label>
+<label><input type="radio" name="q18" value="C">C. Event sampling　事件抽樣</label>
+<label><input type="radio" name="q18" value="D">D. Cluster sampling　整群抽樣</label>
+<div class="fb">答案 Answer: <b>C</b>　Event sampling 事件抽樣。</div></div>
+<div class="mcq" data-ans="A"><div class="q">19. Children behave differently because they know an adult is watching them. This problem is called:</div><div class="qzh">兒童因知道有成人在觀察而改變行為，這個問題稱為：</div>
+<label><input type="radio" name="q19" value="A">A. Reactivity　反應性</label>
+<label><input type="radio" name="q19" value="B">B. Observer bias　觀察者偏差</label>
+<label><input type="radio" name="q19" value="C">C. Social desirability　社會期許</label>
+<label><input type="radio" name="q19" value="D">D. Selection bias　選擇偏差</label>
+<div class="fb">答案 Answer: <b>A</b>　Reactivity 反應性：觀察者在場影響被觀察者行為。</div></div>
+<div class="mcq" data-ans="D"><div class="q">20. A researcher manipulates one or more independent variables in a natural setting to determine the effect on behaviour. This is:</div><div class="qzh">研究者在自然環境中操弄一個或多個自變量，以確定對行為的影響，這是：</div>
+<label><input type="radio" name="q20" value="A">A. Naturalistic observation　自然觀察</label>
+<label><input type="radio" name="q20" value="B">B. Participant observation　參與觀察</label>
+<label><input type="radio" name="q20" value="C">C. Indirect observation　間接觀察</label>
+<label><input type="radio" name="q20" value="D">D. Field experiment　實地實驗</label>
+<div class="fb">答案 Answer: <b>D</b>　Field experiment 實地實驗。</div></div>
+<div class="mcq" data-ans="B"><div class="q">21. A population is divided into distinct units (e.g., age groups) and random samples are drawn from each unit. This is:</div><div class="qzh">把人口分成不同單位（例：年齡組），再從每個單位隨機抽樣，這是：</div>
+<label><input type="radio" name="q21" value="A">A. Cluster sampling　整群抽樣</label>
+<label><input type="radio" name="q21" value="B">B. Stratified random sampling　分層隨機抽樣</label>
+<label><input type="radio" name="q21" value="C">C. Quota sampling　配額抽樣</label>
+<label><input type="radio" name="q21" value="D">D. Systematic sampling　系統抽樣</label>
+<div class="fb">答案 Answer: <b>B</b>　分層＋每層隨機＝stratified；配額抽樣每人機會不均等。</div></div>
+<div class="mcq" data-ans="C"><div class="q">22. Participants who were college students in 1982 completed the same survey in 1982, 1992 and 2002. This is a:</div><div class="qzh">1982 年時是大學生的同一批參加者，於 1982、1992 及 2002 年完成同一份問卷。這是：</div>
+<label><input type="radio" name="q22" value="A">A. Cross-sectional design　橫斷面設計</label>
+<label><input type="radio" name="q22" value="B">B. Successive independent samples design　連續獨立樣本設計</label>
+<label><input type="radio" name="q22" value="C">C. Longitudinal design　縱向設計</label>
+<label><input type="radio" name="q22" value="D">D. Natural groups design　自然組別設計</label>
+<div class="fb">答案 Answer: <b>C</b>　同一批人、多於一次＝longitudinal。</div></div>
+<div class="mcq" data-ans="D"><div class="q">23. Two observers independently count preschool children&#x27;s aggressive acts, and the consistency of their ratings is checked. This assesses:</div><div class="qzh">兩位觀察者各自點算幼兒的攻擊行為，並檢查評分是否一致。這是評估：</div>
+<label><input type="radio" name="q23" value="A">A. Test-retest reliability　重測信度</label>
+<label><input type="radio" name="q23" value="B">B. Internal consistency　內部一致性</label>
+<label><input type="radio" name="q23" value="C">C. Face validity　表面效度</label>
+<label><input type="radio" name="q23" value="D">D. Interrater reliability　評分者間信度</label>
+<div class="fb">答案 Answer: <b>D</b>　不同觀察者一致＝interrater / interobserver reliability。</div></div>
+<div class="mcq" data-ans="A"><div class="q">24. A new depression measure is checked to ensure its scores do NOT correlate with a measure of physical health problems. This is evidence of:</div><div class="qzh">研究者檢查新抑鬱量表的分數「不」與身體健康問題量表相關，這是哪種效度證據？</div>
+<label><input type="radio" name="q24" value="A">A. Discriminant validity　區分效度</label>
+<label><input type="radio" name="q24" value="B">B. Convergent validity　聚合效度</label>
+<label><input type="radio" name="q24" value="C">C. Criterion-related validity　效標關聯效度</label>
+<label><input type="radio" name="q24" value="D">D. Content validity　內容效度</label>
+<div class="fb">答案 Answer: <b>A</b>　與無關構念低／無相關＝discriminant（構念效度的一種）。</div></div>
+<div class="mcq" data-ans="D"><div class="q">25. How many conditions are there in a 2 × 2 × 2 complex design?</div><div class="qzh">2 × 2 × 2 複合設計共有多少個條件？</div>
+<label><input type="radio" name="q25" value="A">A. 6</label>
+<label><input type="radio" name="q25" value="B">B. 4</label>
+<label><input type="radio" name="q25" value="C">C. 12</label>
+<label><input type="radio" name="q25" value="D">D. 8</label>
+<div class="fb">答案 Answer: <b>D</b>　2 × 2 × 2 = 8。</div></div>
+<div class="mcq" data-ans="B"><div class="q">26. What is the purpose of counterbalancing in a repeated measures design?</div><div class="qzh">重複測量設計中使用平衡次序（counterbalancing）的目的是：</div>
+<label><input type="radio" name="q26" value="A">A. To eliminate individual differences　消除個人差異</label>
+<label><input type="radio" name="q26" value="B">B. To distribute practice effects equally across conditions　令練習效應平均分佈於各條件</label>
+<label><input type="radio" name="q26" value="C">C. To match participants on a pre-test　按前測配對參加者</label>
+<label><input type="radio" name="q26" value="D">D. To eliminate practice effects completely　完全消除練習效應</label>
+<div class="fb">答案 Answer: <b>B</b>　Counterbalancing 平衡而非消除練習效應。</div></div>
+<div class="mcq" data-ans="A"><div class="q">27. A study compares stress levels between introverts and extroverts. Why can it NOT make causal inferences?</div><div class="qzh">一項研究比較內向者與外向者的壓力水平，為何「不能」作因果推論？</div>
+<label><input type="radio" name="q27" value="A">A. Because pre-existing group differences are plausible alternative explanations　因為組別原有差異可作其他合理解釋</label>
+<label><input type="radio" name="q27" value="B">B. Because it uses too many participants　因為參加者太多</label>
+<label><input type="radio" name="q27" value="C">C. Because participants are randomly assigned　因為參加者被隨機分配</label>
+<label><input type="radio" name="q27" value="D">D. Because it uses a repeated measures design　因為用了重複測量設計</label>
+<div class="fb">答案 Answer: <b>A</b>　Natural groups design：被試變量是選取而非操弄。</div></div>
+<div class="mcq" data-ans="C"><div class="q">28. &quot;Longer sleep reduces stress only when social support is present.&quot; This describes:</div><div class="qzh">「只有在有社會支持時，睡得較長才會減低壓力。」這描述的是：</div>
+<label><input type="radio" name="q28" value="A">A. A main effect of sleep duration　睡眠時間的主效應</label>
+<label><input type="radio" name="q28" value="B">B. A practice effect　練習效應</label>
+<label><input type="radio" name="q28" value="C">C. An interaction effect　交互作用</label>
+<label><input type="radio" name="q28" value="D">D. A confounding variable　混淆變量</label>
+<div class="fb">答案 Answer: <b>C</b>　一個 IV 的效應視乎另一 IV 的水平＝interaction。</div></div>
+<div class="mcq" data-ans="B"><div class="q">29. In a single-case experimental design, what does the baseline phase function as?</div><div class="qzh">單一個案實驗設計中，基線期的作用相等於：</div>
+<label><input type="radio" name="q29" value="A">A. The intervention　介入</label>
+<label><input type="radio" name="q29" value="B">B. The control group　控制組</label>
+<label><input type="radio" name="q29" value="C">C. The follow-up　跟進期</label>
+<label><input type="radio" name="q29" value="D">D. The dependent variable　因變量</label>
+<div class="fb">答案 Answer: <b>B</b>　Baseline phase functions as control group。</div></div>
+<div class="mcq" data-ans="A"><div class="q">30. In a multiple-baseline design, the intervention is:</div><div class="qzh">多重基線設計中，介入是：</div>
+<label><input type="radio" name="q30" value="A">A. Introduced at different time points across individuals, behaviours or settings　在不同時間點引入，可跨個人、行為或情境</label>
+<label><input type="radio" name="q30" value="B">B. Introduced and withdrawn twice for one participant　對同一參加者引入及撤回兩次</label>
+<label><input type="radio" name="q30" value="C">C. Never introduced　從不引入</label>
+<label><input type="radio" name="q30" value="D">D. Given to a randomly assigned control group　給予隨機分配的控制組</label>
+<div class="fb">答案 Answer: <b>A</b>　Multiple-baseline：不同時間點引入介入。B 描述 ABAB。</div></div>
+<p><button class="btn" id="check">對答案 Check answers</button><span class="score" id="score"></span> <button class="btn" id="reset" style="background:transparent;color:var(--accent)">重做 Reset</button></p>
+<h3>Section B　Short-answer (30%)｜乙部　短答題</h3>
+<div class="qbox"><h4>Question 1 (10%) — Topic 2 Ethics｜第 1 題 — 課題 2 倫理</h4><p>A researcher recruits students from introductory psychology classes to participate in a study examining the effects of alcohol on cognitive functioning. Some students are required to drink 2 ounces of alcohol (mixed with orange juice) before playing a computer game.<br>研究者從心理學入門課招募學生，研究酒精對認知功能的影響。部分學生須飲用 2 安士酒精（混橙汁）後玩電腦遊戲。</p>
+<p><b>(a) Identify the potential risks participants might face in this study. Explain how the researcher should weigh these risks against the benefits. [4 marks]</b><br><b>指出參加者在這研究中可能面對的風險，並解釋研究者應如何衡量風險與效益。［4 分］</b></p>
+<p><b>(b) Explain how the researcher should apply THREE key ethical principles to protect the participants. [6 marks]</b><br><b>解釋研究者應如何運用「三項」主要倫理原則保護參加者。［6 分］</b></p>
+<details><summary>睇評分要點 Show marking points</summary><div class="bi">
+<div class="row"><div class="en">(a) Risks [1 mark each, max 3]: physical injury (intoxication, effects after leaving the lab, e.g., driving); mental/emotional stress (embarrassment, discomfort); social injury (classmates/instructors learning about drinking, possible underage drinking). Evaluate against everyday activities, health and capabilities.</div><div class="zh">(a) 風險［每點 1 分，最多 3 分］：身體傷害（醉酒、離開實驗室後的影響，例如駕駛）；精神／情緒壓力（尷尬、不適）；社會傷害（同學／導師知道其飲酒、可能涉及未成年飲酒）。要按參加者日常活動、健康及能力評估。</div></div>
+<div class="row"><div class="en">(a) Weighing [1 mark]: use the risk/benefit ratio — are benefits greater than risks? Consider costs and benefits to participants, society/community and scientific knowledge; more safeguards as risk increases.</div><div class="zh">(a) 衡量［1 分］：用風險／效益比 — 效益是否大於風險？考慮對參加者、社會／社區及科學知識的成本與效益；風險越大，保障越多。</div></div>
+<div class="row"><div class="en">(b) Any THREE principles, 2 marks each (1 = name/define, 1 = apply to this scenario):</div><div class="zh">(b) 任何「三項」原則，每項 2 分（1 分＝說出／定義，1 分＝應用到情境）：</div></div>
+<div class="row"><div class="en">• Voluntary participation: students must not feel pressured by their instructor; right to withdraw at any time without penalty (e.g., no loss of course credit).</div><div class="zh">• 自願參與：學生不應因導師而感到壓力；可隨時退出而不受懲罰（例如不影響課程學分）。</div></div>
+<div class="row"><div class="en">• Informed consent: explain purpose, procedure (drinking alcohol), risks, benefits, compensation, voluntary nature before participation; check age/health.</div><div class="zh">• 知情同意：事前說明目的、程序（飲酒）、風險、效益、補償、自願性質；確認年齡／健康狀況。</div></div>
+<div class="row"><div class="en">• No harm: screen out those with health conditions or under legal drinking age; monitor participants; ensure they are sober before leaving.</div><div class="zh">• 不傷害：排除有健康問題或未達法定飲酒年齡者；監察參加者；確保清醒後先離開。</div></div>
+<div class="row"><div class="en">• Anonymity/confidentiality: code data with IDs, do not disclose who drank or individual performance to instructors.</div><div class="zh">• 匿名／保密：以編號處理數據，不向導師透露誰飲酒或個人表現。</div></div>
+<div class="row"><div class="en">• Deception &amp; debriefing (if used): justify necessity; debrief afterwards.</div><div class="zh">• 欺騙及事後解說（如有）：須證明有必要；事後解說。</div></div>
+</div></details></div>
+<div class="qbox"><h4>Question 2 (10%) — Topic 6 Observation｜第 2 題 — 課題 6 觀察法</h4><p>A researcher wants to study aggressive behaviour (e.g., hitting, pushing) among children in a kindergarten playground. Aggressive acts happen only occasionally and unpredictably.<br>研究者想研究幼稚園遊樂場內兒童的攻擊行為（例如打人、推人）。攻擊行為只是間中及不可預測地發生。</p>
+<p><b>(a) Compare time sampling and event sampling. Which one is more suitable for this study? Explain. [4 marks]</b><br><b>比較時間抽樣與事件抽樣。哪一種較適合這研究？請解釋。［4 分］</b></p>
+<p><b>(b) Identify TWO issues in observational research that may affect this study, and suggest ONE method to reduce each issue. [6 marks]</b><br><b>指出「兩個」可能影響這研究的觀察研究問題，並就每個問題提出「一個」減少方法。［6 分］</b></p>
+<details><summary>睇評分要點 Show marking points</summary><div class="bi">
+<div class="row"><div class="en">(a) Time sampling [1]: observe at chosen time intervals (systematic/random), e.g., every morning recess. Event sampling [1]: record predefined events whenever they occur during the observation period.</div><div class="zh">(a) 時間抽樣［1］：在選定時段觀察（有系統／隨機），例如每日早上小息。事件抽樣［1］：預先界定的事件在觀察期內一發生就記錄。</div></div>
+<div class="row"><div class="en">(a) Choice [2]: event sampling is more suitable because aggression is infrequent and unpredictable; time sampling might miss the acts. Also affects representativeness/external validity.</div><div class="zh">(a) 選擇［2］：事件抽樣較適合，因攻擊行為罕見及難預測；時間抽樣可能錯過。亦影響代表性／外在效度。</div></div>
+<div class="row"><div class="en">(b) Reactivity [3 = 1 identify + 1 explain + 1 solution]: children change behaviour when they know they are watched → conceal the observer (e.g., observe from a window/video), adaptation (observer visits beforehand so children habituate), or indirect observation.</div><div class="zh">(b) 反應性［3 分＝指出 1＋解釋 1＋方法 1］：兒童知道被觀察而改變行為 → 隱藏觀察者（例如隔窗／錄影）、適應（觀察者預先多次到場令兒童習慣）、或間接觀察。</div></div>
+<div class="row"><div class="en">(b) Observer bias [3]: observer&#x27;s expectations (e.g., boys are more aggressive) affect what is recorded → recognize the bias, keep observers blind to hypotheses, define aggressive acts clearly; check interobserver reliability with two observers.</div><div class="zh">(b) 觀察者偏差［3］：觀察者期望（例如男孩較具攻擊性）影響記錄 → 意識偏差存在、令觀察者不知道假設、清楚界定攻擊行為；用兩位觀察者檢查評分者間信度。</div></div>
+</div></details></div>
+<div class="qbox"><h4>Question 3 (10%) — Topic 8 Experiment｜第 3 題 — 課題 8 實驗</h4><p>A researcher examines the effect of type of music (fast vs. slow) and background noise (absent vs. present) on students&#x27; reading comprehension scores. Participants are randomly assigned to one condition only.<br>研究者探討音樂類型（快 vs 慢）及背景噪音（無 vs 有）對學生閱讀理解分數的影響。參加者被隨機分配到其中一個條件。</p>
+<p><b>(a) Identify the research design. State the number of conditions and list them. [4 marks]</b><br><b>指出研究設計，說明條件數目並列出所有條件。［4 分］</b></p>
+<p><b>(b) Define main effect and interaction effect, and give an example of each based on this study. [4 marks]</b><br><b>定義主效應及交互作用，並根據這研究各舉一例。［4 分］</b></p>
+<p><b>(c) Explain why random assignment allows the researcher to make a causal inference. [2 marks]</b><br><b>解釋為何隨機分配令研究者可以作因果推論。［2 分］</b></p>
+<details><summary>睇評分要點 Show marking points</summary><div class="bi">
+<div class="row"><div class="en">(a) 2 × 2 complex design [1] using independent groups (random groups) design for both IVs [1]; 4 conditions [1]: fast/no noise, fast/noise, slow/no noise, slow/noise [1].</div><div class="zh">(a) 2 × 2 複合設計［1］，兩個自變量都用獨立組別（隨機組別）設計［1］；共 4 個條件［1］：快歌／無噪音、快歌／有噪音、慢歌／無噪音、慢歌／有噪音［1］。</div></div>
+<div class="row"><div class="en">(b) Main effect [1 + 1]: overall effect of one IV regardless of the other, e.g., overall, students in the noise conditions score lower than those in no-noise conditions.</div><div class="zh">(b) 主效應［1＋1］：一個自變量不論另一自變量的整體效應，例：整體而言，有噪音組的分數低於無噪音組。</div></div>
+<div class="row"><div class="en">(b) Interaction [1 + 1]: effect of one IV depends on the level of the other, e.g., fast music lowers comprehension only when noise is present.</div><div class="zh">(b) 交互作用［1＋1］：一個自變量的效應視乎另一自變量的水平，例：只有在有噪音時，快歌先會降低理解分數。</div></div>
+<div class="row"><div class="en">(c) [2]: random assignment balances individual differences so groups are comparable before the IV; with other conditions held constant, any difference in the DV can only be attributed to the IV (eliminates alternative explanations).</div><div class="zh">(c)［2］：隨機分配平衡個人差異，令各組在操弄前相若；其他條件保持一致時，因變量的差異只能歸因於自變量（排除其他解釋）。</div></div>
+</div></details></div>
+<div class="qbox"><h4>Extra practice – Topic 7 Questionnaire (not counted in the mock)<br>額外練習 — 課題 7 問卷（不計入模擬試卷分數）</h4><p>A university wants to survey students&#x27; attitudes towards online learning. (a) Distinguish probability from non-probability sampling, giving ONE example of each. (b) Compare internet surveys and personal interviews in terms of advantages and biases. (c) The university wants to track how attitudes of the student population change from 2026 to 2030. Which survey-research design is most suitable? Explain.<br>某大學想調查學生對網上學習的態度。(a) 區分概率與非概率抽樣，並各舉一例。(b) 比較網上問卷與面對面訪問的優點及偏差。(c) 大學想追蹤 2026 至 2030 年學生群體態度的轉變，哪種調查研究設計最合適？請解釋。</p><details><summary>睇評分要點 Show marking points</summary><div class="bi">
+<div class="row"><div class="en">(a) Probability: every member has an equal chance (e.g., simple random sample from the registrar&#x27;s list / stratified by faculty). Non-probability: not equal chance (e.g., convenience sample of students in the canteen; snowball). Probability sampling gives a representative sample.</div><div class="zh">(a) 概率：每人被選機會均等（例：從註冊處名單簡單隨機抽樣／按學系分層抽樣）。非概率：機會不均等（例：在飯堂找方便的學生；滾雪球）。概率抽樣得到有代表性樣本。</div></div>
+<div class="row"><div class="en">(b) Internet: efficient, low cost, large &amp; diverse sample; but response rate bias, selection bias, no control of environment. Personal interview: more control over administration; but costly and interviewer bias.</div><div class="zh">(b) 網上：有效率、低成本、樣本大而多元；但有回應率偏差、選擇偏差、無法控制環境。面對面：對施測控制較多；但成本高及有訪問者偏差。</div></div>
+<div class="row"><div class="en">(c) Successive independent samples design (population-level change; different samples from the same population each year; same questions). If the aim were changes within the same individuals → longitudinal design.</div><div class="zh">(c) 連續獨立樣本設計（人口層面轉變；每年從同一人口抽不同樣本；問相同問題）。若目的是同一批人的個人轉變 → 縱向設計。</div></div>
+</div></details></div>
+<h3>Section C　Long-answer (25%)｜丙部　長答題</h3><div class="qbox"><p>Many university students use their smartphones before going to sleep. A researcher is interested in the relationship between pre-sleep smartphone use and sleep quality among university students in Hong Kong.<br>很多大學生睡前會用手機。研究者想探討香港大學生睡前使用手機與睡眠質素之間的關係。</p>
+<p><b>(a) Design a CROSS-SECTIONAL SURVEY study on this topic. In your answer: (i) formulate a research question and a research hypothesis; (ii) identify the variables and explain how you would measure them (including reliability/validity); (iii) explain how you would recruit participants; (iv) describe how data would be collected; (v) suggest an appropriate data analysis method. [12 marks]</b><br><b>(a) 就此題目設計一個「橫斷面調查」研究。答案須包括：(i) 訂立研究問題及研究假設；(ii) 指出變量並解釋如何量度（包括信度／效度）；(iii) 解釋如何招募參加者；(iv) 描述如何收集數據；(v) 建議合適的數據分析方法。［12 分］</b></p>
+<p><b>(b) The researcher now wants to test whether pre-sleep smartphone use CAUSES poorer sleep quality. Design an EXPERIMENT using either an independent groups design or a repeated measures design. In your answer: (i) state the hypothesis; (ii) explain how you would manipulate the IV, measure the DV and control extraneous variables; (iii) explain how participants are recruited and assigned to conditions; (iv) describe data collection and suggest a data analysis method; (v) explain why this design allows a causal conclusion that the survey in (a) cannot. [13 marks]</b><br><b>(b) 研究者現在想測試睡前用手機是否「導致」睡眠質素變差。請用獨立組別設計或重複測量設計設計一個「實驗」。答案須包括：(i) 列出假設；(ii) 解釋如何操弄自變量、量度因變量及控制外擾變量；(iii) 解釋如何招募及分配參加者；(iv) 描述數據收集方法並建議分析方法；(v) 解釋為何這個設計可以作因果結論，而 (a) 的調查不能。［13 分］</b></p>
+<details><summary>(a) 評分要點 Marking points [12]</summary><div class="bi">
+<div class="row"><div class="en">(i) RQ &amp; hypothesis [2]: RQ — &#x27;What is the relationship between pre-sleep smartphone use and sleep quality among HK university students?&#x27; H — &#x27;The longer students use smartphones before sleep, the poorer their sleep quality.&#x27;</div><div class="zh">(i) 研究問題及假設［2］：問題 —「香港大學生睡前使用手機與睡眠質素有何關係？」假設 —「學生睡前用手機時間越長，睡眠質素越差。」</div></div>
+<div class="row"><div class="en">(ii) Variables &amp; measurement [3]: predictor/IV = pre-sleep smartphone use (operationalized as minutes of use in the hour before sleep, self-report); outcome/DV = sleep quality (existing sleep quality scale). Use established scales; check reliability (Cronbach&#x27;s alpha, test-retest) and validity (e.g., criterion/construct). Collect demographics (age, gender, year) as control variables.</div><div class="zh">(ii) 變量及量度［3］：預測／自變量＝睡前用手機（操作化為睡前一小時用機分鐘數，自陳）；結果／因變量＝睡眠質素（用現成睡眠質素量表）。用已建立量表；檢查信度（Cronbach&#x27;s α、重測）及效度（效標／構念）。收集人口資料（年齡、性別、年級）作控制變量。</div></div>
+<div class="row"><div class="en">(iii) Recruitment [3]: population = HK university students; sampling frame = registrar&#x27;s lists; probability sampling (e.g., stratified random by university/year) for a representative sample; mention informed consent, voluntary participation, anonymity.</div><div class="zh">(iii) 招募［3］：人口＝香港大學生；抽樣框＝註冊處名單；以概率抽樣（例：按大學／年級分層隨機）取得代表性樣本；提及知情同意、自願參與、匿名。</div></div>
+<div class="row"><div class="en">(iv) Data collection [2]: one-time questionnaire administered at a single point in time (cross-sectional), e.g., internet survey — efficient, low cost; note possible response rate/selection bias and social desirability.</div><div class="zh">(iv) 數據收集［2］：在同一時間點進行一次問卷（橫斷面），例如網上問卷 — 有效率、低成本；留意回應率／選擇偏差及社會期許。</div></div>
+<div class="row"><div class="en">(v) Analysis [2]: correlation between the two numeric variables; simple linear regression to predict sleep quality from smartphone use (interpret b). Note: correlation does not establish causation.</div><div class="zh">(v) 分析［2］：兩個數值變量的相關分析；用簡單線性回歸以用機時間預測睡眠質素（解釋 b）。註：相關不代表因果。</div></div>
+</div></details><details><summary>(b) 評分要點 Marking points [13]</summary><div class="bi">
+<div class="row"><div class="en">(i) Hypothesis [1]: &#x27;Participants who use a smartphone for 60 minutes before sleep will report poorer sleep quality than those who do not use a smartphone.&#x27;</div><div class="zh">(i) 假設［1］：「睡前用手機 60 分鐘的參加者，睡眠質素會比不用手機者差。」</div></div>
+<div class="row"><div class="en">(ii) Manipulation, measurement, control [4]: IV = smartphone use before sleep (60 min use vs. no use, e.g., reading a paper book); DV = sleep quality (sleep quality scale / sleep diary next morning); control extraneous variables — same bedtime, no caffeine, same room conditions/lighting, same instructions → control variables, not confounds.</div><div class="zh">(ii) 操弄、量度、控制［4］：自變量＝睡前用手機（用 60 分鐘 vs 不用，例如改為看紙本書）；因變量＝睡眠質素（翌晨填睡眠質素量表／睡眠日記）；控制外擾變量 — 相同就寢時間、不飲咖啡因、相同房間／燈光、相同指示 → 成為控制變量而非混淆變量。</div></div>
+<div class="row"><div class="en">(iii) Recruitment &amp; assignment [3]: recruit students (with informed consent). Independent groups: randomly assign to conditions (random groups design) to balance individual differences; if few participants, matched groups on baseline sleep quality then random assignment. OR Repeated measures: each participant does both conditions on different nights, counterbalance order (half A→B, half B→A) to balance practice/carry-over effects.</div><div class="zh">(iii) 招募及分配［3］：招募學生（知情同意）。獨立組別：隨機分配到各條件（隨機組別設計）以平衡個人差異；如人數少，可按基線睡眠質素配對後再隨機分配。或重複測量：每人在不同晚上做兩個條件，以平衡次序（一半 A→B，一半 B→A）平衡練習／延續效應。</div></div>
+<div class="row"><div class="en">(iv) Data collection &amp; analysis [3]: measure DV after each condition using the same scale; independent groups → independent-samples t-test (ANOVA if &gt; 2 groups); repeated measures → paired-samples t-test.</div><div class="zh">(iv) 數據收集及分析［3］：每個條件後用相同量表量度因變量；獨立組別 → 獨立樣本 t 檢定（多於兩組用 ANOVA）；重複測量 → 配對樣本 t 檢定。</div></div>
+<div class="row"><div class="en">(v) Causal inference [2]: experiment meets the three conditions — time order (IV manipulated before DV measured), covariation, and elimination of alternative explanations (random assignment + holding conditions constant). The cross-sectional survey only shows correlation (supports description/prediction).</div><div class="zh">(v) 因果推論［2］：實驗符合三個條件 — 時間次序（先操弄自變量再量度因變量）、共變、排除其他解釋（隨機分配＋保持條件一致）。橫斷面調查只顯示相關（只支持描述／預測）。</div></div>
+</div></details></div>
+<h2 id="answers">Part D　MC Answer Key｜選擇題答案</h2><details><summary>顯示全部答案 Show all answers</summary><table class="info"><tr><th>Q</th><th>Ans</th><th>Explanation 解釋</th></tr>
+<tr><td>1（T1）</td><td>B</td><td>Tentative 暫定性：新證據可以改變或完善理論（牛頓 → 愛因斯坦）。</td></tr>
+<tr><td>2（T1）</td><td>C</td><td>Selective observation 選擇性觀察：只睇到符合期望的資料。</td></tr>
+<tr><td>3（T1）</td><td>D</td><td>Explanation 解釋＝找出原因；Prediction 只靠相關作預測。</td></tr>
+<tr><td>4（T2）</td><td>A</td><td>Anonymity 匿名：連研究者都認唔出；Confidentiality 保密：研究者認得出但唔公開。</td></tr>
+<tr><td>5（T2）</td><td>B</td><td>Minimal risk 最低風險的定義。</td></tr>
+<tr><td>6（T2）</td><td>C</td><td>無法作法律同意時：盡量取得本人 assent＋家長／監護人 informed consent。</td></tr>
+<tr><td>7（T2）</td><td>D</td><td>IACUC 審查動物研究；IRB 審查人類研究。</td></tr>
+<tr><td>8（T3）</td><td>A</td><td>開發及測試量度工具＝Construction of measurement instruments。</td></tr>
+<tr><td>9（T3）</td><td>B</td><td>Operationalization 操作化＝怎樣量度；Conceptualization 概念化＝界定指標及面向。</td></tr>
+<tr><td>10（T3）</td><td>C</td><td>課堂流程：Topic → Purpose → Research question → Literature review → Hypothesis。</td></tr>
+<tr><td>11（T4）</td><td>A</td><td>B、C、D 都係量化數據特徵。</td></tr>
+<tr><td>12（T4）</td><td>D</td><td>問「經驗」、「為何」、「如何」屬質性問題。</td></tr>
+<tr><td>13（T4）</td><td>B</td><td>Focus group 焦點小組。</td></tr>
+<tr><td>14（T5）</td><td>C</td><td>Ratio＝Interval＋true zero point。</td></tr>
+<tr><td>15（T5）</td><td>D</td><td>未受控制的外擾變量＝confounding variable 混淆變量。</td></tr>
+<tr><td>16（T5）</td><td>A</td><td>b（斜率）＝X 每增加 1 單位 Y 的變化；8.3 先係常數 a。</td></tr>
+<tr><td>17（T5）</td><td>B</td><td>同一批人兩個分數＝paired / dependent means t-test。</td></tr>
+<tr><td>18（T6）</td><td>C</td><td>Event sampling 事件抽樣。</td></tr>
+<tr><td>19（T6）</td><td>A</td><td>Reactivity 反應性：觀察者在場影響被觀察者行為。</td></tr>
+<tr><td>20（T6）</td><td>D</td><td>Field experiment 實地實驗。</td></tr>
+<tr><td>21（T7）</td><td>B</td><td>分層＋每層隨機＝stratified；配額抽樣每人機會不均等。</td></tr>
+<tr><td>22（T7）</td><td>C</td><td>同一批人、多於一次＝longitudinal。</td></tr>
+<tr><td>23（T7）</td><td>D</td><td>不同觀察者一致＝interrater / interobserver reliability。</td></tr>
+<tr><td>24（T7）</td><td>A</td><td>與無關構念低／無相關＝discriminant（構念效度的一種）。</td></tr>
+<tr><td>25（T8）</td><td>D</td><td>2 × 2 × 2 = 8。</td></tr>
+<tr><td>26（T8）</td><td>B</td><td>Counterbalancing 平衡而非消除練習效應。</td></tr>
+<tr><td>27（T8）</td><td>A</td><td>Natural groups design：被試變量是選取而非操弄。</td></tr>
+<tr><td>28（T8）</td><td>C</td><td>一個 IV 的效應視乎另一 IV 的水平＝interaction。</td></tr>
+<tr><td>29（T9）</td><td>B</td><td>Baseline phase functions as control group。</td></tr>
+<tr><td>30（T9）</td><td>A</td><td>Multiple-baseline：不同時間點引入介入。B 描述 ABAB。</td></tr>
+</table></details><p class='muted'>短答及長答評分要點喺每題下面「睇評分要點」。</p></main>
+<footer>PSY206 revision pack · personal study notes｜個人溫習用</footer>
+<script>
+const qs=[...document.querySelectorAll('.mcq')];
+document.getElementById('check').onclick=()=>{let s=0;qs.forEach(q=>{const a=q.dataset.ans;q.classList.add('done');q.querySelectorAll('label').forEach(l=>{l.classList.remove('right','wrong');const v=l.querySelector('input').value;if(v===a)l.classList.add('right');else if(l.querySelector('input').checked)l.classList.add('wrong');});const c=q.querySelector('input:checked');if(c&&c.value===a)s++;});document.getElementById('score').textContent=`${s} / ${qs.length}（${(s*1.5).toFixed(1)}% / 45%）`;};
+document.getElementById('reset').onclick=()=>{qs.forEach(q=>{q.classList.remove('done');q.querySelectorAll('label').forEach(l=>l.classList.remove('right','wrong'));q.querySelectorAll('input').forEach(i=>i.checked=false);});document.getElementById('score').textContent='';};
+</script></body></html>
